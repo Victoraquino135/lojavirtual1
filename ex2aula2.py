@@ -1,6 +1,0 @@
-vendas = (100, 200, 150, 100, 300, 100)
-print(f"Quantidade de vezes que 100 aparece: {(vendas.count(100))}")
-print(f"Maior venda: {max(vendas)}")
-print(f"Menor Venda: {min(vendas)}")
-print(f"total das vendas {sum(vendas)}")
-print(f"Media das vendas {sum(vendas) / len(vendas)}")
